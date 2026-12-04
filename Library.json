@@ -1,0 +1,48 @@
+{
+    "books": [
+        {
+            "id": "B-W5Q4L",
+            "title": "Game of Thrones",
+            "author": "Aditya",
+            "total_copies": 30,
+            "available_copies": 29,
+            "added_on": "2026-12-04 15:03:24"
+        },
+        {
+            "id": "B-FB953",
+            "title": "Breaking bad",
+            "author": "Harsh",
+            "total_copies": 25,
+            "available_copies": 25,
+            "added_on": "2026-12-04 15:04:49"
+        },
+        {
+            "id": "B-N17SJ",
+            "title": "Money Heist",
+            "author": "\u00c1lex Pina",
+            "total_copies": 100,
+            "available_copies": 100,
+            "added_on": "2026-12-04 17:19:30"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-SDFQY",
+            "name": "Jhathalal",
+            "email": "jhathalal@gmail.com",
+            "borowed": [
+                {
+                    "book_id": "B-W5Q4L",
+                    "title": "Game of Thrones",
+                    "borrow_on": "2026-12-04 16:31:15"
+                }
+            ]
+        },
+        {
+            "id": "M-KSNG7",
+            "name": "Aditya Thakur",
+            "email": "aditya@gmail.com",
+            "borowed": []
+        }
+    ]
+}
